@@ -713,9 +713,9 @@
           "url": "https://whoswholegal.com",
           "details": [
             {
-              "EN": "International Arbitration — Highly Recommended",
-              "ES": "Arbitraje Internacional: Highly Recommended",
-              "PT": "Arbitragem Internacional, Highly Recommended"
+              "EN": "International Arbitration: Thought Leader",
+              "ES": "Arbitraje Internacional: Thought Leader",
+              "PT": "Arbitragem Internacional: Thought Leader"
             }
           ],
           "sourceES": "Lexology (anteriormente Who’s Who Legal)",
@@ -783,6 +783,18 @@
         }
       ],
       "speakingEngagements": [
+        {
+          "title": {
+            "EN": "Current Issues Involving International Arbitration and Litigation in Brazil",
+            "ES": "Current Issues Involving International Arbitration and Litigation in Brazil",
+            "PT": "Current Issues Involving International Arbitration and Litigation in Brazil"
+          },
+          "event": {
+            "EN": "Brazil Day at the City Bar, New York (November 20, 2026)",
+            "ES": "Jornada sobre Brasil en el Colegio de Abogados de la Ciudad de Nueva York, Nueva York (20 de noviembre de 2026)",
+            "PT": "Dia do Brasil no City Bar de Nova York, Nova York (20 de novembro de 2026)"
+          }
+        },
         {
           "title": {
             "EN": "Anulación y reconocimiento de laudos arbitrales: el orden público ante los tribunales de Estados Unidos",
